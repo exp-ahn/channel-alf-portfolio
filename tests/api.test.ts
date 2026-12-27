@@ -71,3 +71,18 @@ it("상담 도구는 사이트 승인과 유효한 연결 코드가 모두 필�
 	await api("link", token, {});
 	expect((await api("alf/lookup", "test", input)).status).toBe(401);
 });
+it("조회 저장소 장애는 원문을 노출하지 않고 미확인으로 처리한다", async () => {
+	const res = await app.request(
+		"/api/booking",
+		{ headers: { Authorization: `Bearer ${crypto.randomUUID()}` } },
+		{
+			DB: {
+				prepare() {
+					throw Error("private");
+				},
+			},
+		},
+	);
+	expect(res.status).toBe(503);
+	expect(await res.json()).toEqual({ error: "unconfirmed" });
+});
