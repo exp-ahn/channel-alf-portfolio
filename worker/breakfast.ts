@@ -7,7 +7,9 @@ export type Booking = {
 };
 export class Breakfast {
 	constructor(private readonly booking: Booking) {}
-	status(now: number) {
+	status(
+		now: number,
+	): "changed" | "excluded" | "closed" | "approved" | "eligible" {
 		if (this.booking.receipt) return "changed";
 		if (!this.booking.included) return "excluded";
 		if (now >= this.booking.deadline) return "closed";

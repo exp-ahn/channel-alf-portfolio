@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="540" viewBox="0 0 720 540">
+<defs>
+<linearGradient id="sky" x2="0" y2="1"><stop stop-color="#f5cf9e"/><stop offset="1" stop-color="#ffeaba"/></linearGradient>
+<pattern id="cloth" width="50" height="50" patternUnits="userSpaceOnUse" patternTransform="rotate(20)"><path fill="#f1dfb9" d="M0 0H50V50H0z"/><path stroke="#ac5639" stroke-width="12" opacity=".43" d="M16 0v50M0 16h50"/></pattern>
+<filter id="grain"><feTurbulence baseFrequency=".58" numOctaves="3" stitchTiles="stitch"/></filter>
+</defs>
+<path fill="url(#sky)" d="M0 0h720v290H0z"/>
+<circle cx="465" cy="141" r="84" fill="#fff8d5"/>
+<path fill="#81aba2" d="M0 194h720v198H0z"/>
+<path fill="#477877" d="M0 93q67 9 134 48t195 65H0M720 140q-73 8-175 65h175"/>
+<path stroke="#ffefbc" stroke-width="5" d="M423 204h94m-110 15h81m-33 13h78m-146 11h108m-65 12h120m-156 14h86M81 258h116m54-21h54"/>
+<path fill="#244940" d="M0 0h49v330H0M677 0h43v350h-43M0 282h720v15H0"/>
+<path fill="#c37744" d="M0 299h720v241H0z"/>
+<path fill="url(#cloth)" d="M0 328l275-24 445 165v71H0z"/>
+<ellipse cx="296" cy="449" rx="241" ry="96" fill="#934529" opacity=".45"/>
+<ellipse cx="271" cy="424" rx="236" ry="96" fill="#fff1cf"/>
+<ellipse cx="270" cy="424" rx="205" ry="77" stroke="#456859" stroke-width="4" fill="none"/>
+<g fill="#cf692f" stroke="#8a411c" stroke-width="4">
+<path d="M108 439Q95 350 251 354T396 456Q336 405 253 407T108 439"/>
+<path d="M139 389Q147 335 192 357L220 410Q166 403 139 423Z"/>
+<path d="M344 376Q314 339 287 356L275 410Q312 407 350 431Z"/>
+<path d="M180 360Q220 311 300 352L273 418Q240 409 218 418Z" fill="#e59335"/>
+</g>
+<path stroke="#ffce72" fill="none" stroke-width="9" stroke-linecap="round" d="M203 361q31-19 71-4m-60 21q29-12 53-3m-107 1 15-8m138 2 12 10"/>
+<g fill="#2e4143"><circle cx="306" cy="449" r="12"/><circle cx="335" cy="458" r="10"/><circle cx="352" cy="441" r="12"/></g>
+<ellipse cx="555" cy="381" rx="132" ry="46" fill="#a55632"/>
+<ellipse cx="542" cy="361" rx="129" ry="45" fill="#f8dda8"/>
+<ellipse cx="638" cy="312" rx="37" ry="30" stroke="#fff3da" stroke-width="16" fill="none"/>
+<path fill="#ffefd0" d="M452 274h181q-5 104-90 104t-91-104"/>
+<ellipse cx="542" cy="274" rx="91" ry="31" fill="#fffbdf"/>
+<ellipse cx="542" cy="277" rx="80" ry="23" fill="#553121"/>
+<path d="M482 280q32-20 88-13" stroke="#bb7540" stroke-width="6" fill="none"/>
+<path d="M0 310Q89 204 145 81M39 250Q61 153 54 80" stroke="#173d33" stroke-width="8" fill="none"/>
+<path fill="#234f3e" d="M88 183Q96 29 236 0 210 87 88 183M55 145Q-21 75 39 0q52 74 16 145M50 242q70-128 193-98Q155 230 50 242M23 280Q-8 231 0 136q69 59 23 144"/>
+<path filter="url(#grain)" opacity=".14" d="M0 0h720v540H0z"/>
+</svg>
