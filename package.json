@@ -1,0 +1,33 @@
+{
+  "name": "channel-alf-portfolio",
+  "version": "1.0.0",
+  "scripts": {
+    "test": "vitest run",
+    "dev": "npm run build && wrangler dev",
+    "build": "tsc --noEmit && vite build",
+    "typecheck": "tsc --noEmit",
+    "format": "biome format --write src worker tests",
+    "lint": "biome check src worker tests",
+    "deploy": "npm run build && wrangler deploy"
+  },
+  "type": "module",
+  "private": true,
+  "dependencies": {
+    "@channel.io/channel-web-sdk-loader": "^2.0.2",
+    "hono": "^5.0.6",
+    "lucide-react": "^1.96.0",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1"
+  },
+  "devDependencies": {
+    "@biomejs/biome": "^2.6.12",
+    "@cloudflare/workers-types": "^5.20261223.1",
+    "@types/node": "^26.6.12",
+    "@types/react": "^19.3.4",
+    "@types/react-dom": "^19.3.0",
+    "typescript": "^7.1.2",
+    "vite": "^8.4.6",
+    "vitest": "^5.1.2",
+    "wrangler": "^4.177.0"
+  }
+}
