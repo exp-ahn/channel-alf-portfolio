@@ -1,0 +1,40 @@
+# Local settings and secrets
+.DS_Store
+.env
+.env.*
+!.env.example
+!.env.*.example
+*.log
+
+# Dependencies and generated output
+node_modules/
+dist/
+build/
+.next/
+.nuxt/
+.output/
+.cache/
+.venv/
+__pycache__/
+*.py[cod]
+
+# Test reports
+coverage/
+playwright-report/
+test-results/
+
+# Local planning and agent instructions
+/docs/
+/Docs/
+/AGENTS.md
+/CLAUDE.md
+
+# Cloudflare local state and bindings
+.wrangler/
+.dev.vars
+.dev.vars.*
+!.dev.vars.example
+*.sqlite
+*.sqlite-*
+/portfolio/
+/artifacts/
