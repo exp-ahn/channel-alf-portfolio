@@ -216,6 +216,10 @@ export function App() {
 				</section>
 				<section id="policy">
 					<h2>이용 안내</h2>
+					<p>
+						<a href="/breakfast">조식 시간과 수수료</a> ·{" "}
+						<a href="/exceptions">변경 제한과 예약자 확인</a>
+					</p>
 					<details open>
 						<summary>조식 시간은 언제까지 바꿀 수 있나요?</summary>
 						<p>
