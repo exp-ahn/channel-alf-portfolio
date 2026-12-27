@@ -8,7 +8,7 @@
     "typecheck": "tsc --noEmit",
     "format": "biome format --write src worker tests",
     "lint": "biome check src worker tests",
-    "deploy": "npm run build && wrangler deploy"
+    "deploy": "npm run build && wrangler deploy -c wrangler.remote.json"
   },
   "type": "module",
   "private": true,
@@ -25,6 +25,7 @@
     "@types/node": "^26.6.12",
     "@types/react": "^19.3.4",
     "@types/react-dom": "^19.3.0",
+    "miniflare": "^4.20260730.0",
     "typescript": "^7.1.2",
     "vite": "^8.4.6",
     "vitest": "^5.1.2",

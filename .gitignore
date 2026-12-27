@@ -38,3 +38,4 @@ test-results/
 *.sqlite-*
 /portfolio/
 /artifacts/
+/wrangler.remote.json
