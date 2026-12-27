@@ -26,4 +26,21 @@ export class Service {
 		const row = await this.store.read(key, linked, now);
 		return row ? new Breakfast(row).view(now) : null;
 	}
+	async execute(key: string, linked: boolean, action: "approve" | "change") {
+		const row = await this.store.read(key, linked, Date.now());
+		if (!row) return null;
+		const booking = new Breakfast(row);
+		const now = Date.now();
+		if (linked && action === "approve") return null;
+		const next =
+			action === "approve"
+				? booking.approve(now)
+				: booking.change(now, crypto.randomUUID());
+		// 한 예약에서 가능한 변경이 하나이므로 재시도에도 최초 영수증을 반환한다.
+		if (next) {
+			const saved = await this.store.save(row, next, linked ? key : null);
+			if (saved) return new Breakfast(saved).view(now);
+		}
+		return this.get(key, linked);
+	}
 }
