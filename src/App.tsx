@@ -6,8 +6,8 @@ import {
 	Sunrise,
 } from "lucide-react";
 import { useCallback, useEffect, useState } from "react";
-
 import { create, request, type View } from "./api";
+import { PreviewRecord } from "./PreviewRecord";
 import "./style.css";
 
 const pluginKey = import.meta.env.VITE_CHANNEL_PLUGIN_KEY;
@@ -216,6 +216,7 @@ export function App() {
 				</section>
 				<section id="policy">
 					<h2>이용 안내</h2>
+					<PreviewRecord />
 					<p>
 						<a href="/breakfast">조식 시간과 수수료</a> ·{" "}
 						<a href="/exceptions">변경 제한과 예약자 확인</a>

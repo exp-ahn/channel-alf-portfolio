@@ -59,3 +59,10 @@ it("응답 대기 중 중복 클릭을 막고 지연 실패 시 재확인을 안
 		"확인할 수 없습니다",
 	);
 });
+it("미리보기 기록은 이용자가 펼친 경우에만 표시한다", async () => {
+	render(<App />);
+	expect(screen.queryByText(/같은 질문/)).toBeNull();
+	await userEvent.click(screen.getByText(/미리보기 기록/));
+	expect(await screen.findByText(/같은 질문/)).toBeTruthy();
+	expect(screen.getByText(/상담원 연결은 검증 전/)).toBeTruthy();
+});

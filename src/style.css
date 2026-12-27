@@ -231,3 +231,16 @@ summary {
 		margin-top: 28px;
 	}
 }
+article {
+	max-width: 720px;
+}
+article h3 {
+	font-size: 19px;
+	margin-top: 24px;
+}
+blockquote {
+	margin: 12px 0 20px;
+	padding: 12px 20px;
+	background: #e8efe7;
+	border-left: 3px solid #205747;
+}
